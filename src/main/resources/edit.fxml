@@ -57,7 +57,7 @@
                   <Insets right="60.0" />
                </HBox.margin>
             </Button>
-            <Button contentDisplay="BOTTOM" mnemonicParsing="false" text="Atšaukti" />
+            <Button contentDisplay="BOTTOM" mnemonicParsing="false" onAction="#close" text="Atšaukti" />
          </children>
       </HBox>
    </children>

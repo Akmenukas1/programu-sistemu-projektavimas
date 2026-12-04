@@ -1,7 +1,142 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="71a4caf0-d874-4086-90ad-625d23808527" name="Changes" comment="kodas">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema.db" beforeDir="false" afterPath="$PROJECT_DIR$/sistema.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Controller.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Controller.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/TransactionController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/TransactionController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/edit.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/edit.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/TransactionControllerDateGenerationTest.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Akmenukas1&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Akmenukas1/programu-sistemu-projektavimas.git&quot;,
+    &quot;accountId&quot;: &quot;b7b03a95-9622-4094-964f-3c9e2ee2be37&quot;
+  }
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0001610776916274" />
+      <entry key="S2" value="1.1232520310496514" />
+      <entry key="S5" value="1.7128573051870424" />
+      <entry key="S10" value="3.0372466260277875" />
+      <entry key="S30" value="8.547336540271829" />
+      <entry key="S60" value="15.256388195561978" />
+      <entry key="M2" value="25.469657303740654" />
+      <entry key="M5" value="49.080626749571394" />
+      <entry key="M10" value="90.91028357680145" />
+      <entry key="M15" value="136.38703739287857" />
+      <entry key="M30" value="255.41381432188302" />
+      <entry key="H1" value="393.4790322625951" />
+      <entry key="H2" value="505.9451368280077" />
+      <entry key="H4" value="579.0843978234523" />
+      <entry key="D1" value="651.1838190410778" />
+      <entry key="W1" value="664.7100486130622" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="2.725434291445409E-149" />
+      <entry key="S10" value="5.220569213644581E-75" />
+      <entry key="S30" value="1.7347595459603134E-25" />
+      <entry key="S60" value="4.165044472704105E-13" />
+      <entry key="M2" value="6.453715575313243E-7" />
+      <entry key="M5" value="0.0033413650725699633" />
+      <entry key="M10" value="0.057804541971803146" />
+      <entry key="M15" value="0.14950004023175434" />
+      <entry key="M30" value="0.38665235060937386" />
+      <entry key="H1" value="0.6218137587810152" />
+      <entry key="H2" value="0.7885516842801185" />
+      <entry key="H4" value="0.8880043267237615" />
+      <entry key="D1" value="0.9803982190076123" />
+      <entry key="W1" value="0.9971759317860182" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9460576467255959" />
+      <entry key="MS500" value="0.9891308814208609" />
+      <entry key="S2" value="1.1202662430279784" />
+      <entry key="S5" value="1.7112187773359884" />
+      <entry key="S10" value="3.035913910250002" />
+      <entry key="S30" value="8.546198268913358" />
+      <entry key="S60" value="15.255419121458974" />
+      <entry key="M2" value="25.468875220871045" />
+      <entry key="M5" value="49.08324584327752" />
+      <entry key="M10" value="90.96637004708171" />
+      <entry key="M15" value="136.53395118267156" />
+      <entry key="M30" value="255.79729308906934" />
+      <entry key="H1" value="394.0983016690101" />
+      <entry key="H2" value="506.73206851177514" />
+      <entry key="H4" value="579.9714867261463" />
+      <entry key="D1" value="652.1640481746882" />
+      <entry key="W1" value="665.7071999585381" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="3MxzOKwYeS5RE4pKFr6Ep6MIlzl" />
-  <component name="PropertiesComponent">{}</component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Launcher.executor": "Run",
+    "JUnit.TransactionControllerCorrectEndDateTest.executor": "Run",
+    "JUnit.TransactionControllerDateGenerationTest.executor": "Run",
+    "JUnit.TransactionControllerEarlierEndDateTest.executor": "Run",
+    "JUnit.TransactionControllerSameDateTest.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Projects/test/programu-sistemu-projektavimas",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
   <component name="RunManager">
     <configuration name="Launcher" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Launcher" />
@@ -26,5 +161,31 @@
         <item itemvalue="Application.Launcher" />
       </list>
     </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10315.125" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10315.125" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="71a4caf0-d874-4086-90ad-625d23808527" name="Changes" comment="" />
+      <created>1796306975519</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796306975519</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Update Kursinis darbas I etapas.pdf" />
+    <MESSAGE value="kodas" />
+    <option name="LAST_COMMIT_MESSAGE" value="kodas" />
   </component>
 </project>

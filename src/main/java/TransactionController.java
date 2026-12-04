@@ -53,6 +53,7 @@ public class TransactionController {
         alert.showAndWait();
     }
 
+    @FXML
     private void close(){
         Stage stage;
         stage = (Stage) nameField.getScene().getWindow();
@@ -86,19 +87,24 @@ public class TransactionController {
             if("Kartą per mėn.".equals(periodComboBox.getValue())){
                 LocalDate endDate = datePicker.getValue();
 
-                if(endDate == null || endDate.isBefore(LocalDate.now())){
-                    klaida("Pasirinkite tinkamą pabaigos datą!");
+                if(endDate == null){
+                    klaida("Pasirinkite pabaigos datą!");
                 }
                 else{
                     List<LocalDate> dates = generateDates(LocalDate.now(),endDate);
 
-                    for(LocalDate date : dates){
-                        selected = new Irasas();
-                        selected.setData(String.valueOf(date));
-                        Irasas irasas = transaction();
-                        genericHibernate.create(irasas);
+                    if (dates.isEmpty()){
+                        klaida("Pabaigos data negali būti ankstesnė už pradžios datą!");
                     }
-                    close();
+                    else {
+                        for (LocalDate date : dates) {
+                            selected = new Irasas();
+                            selected.setData(String.valueOf(date));
+                            Irasas irasas = transaction();
+                            genericHibernate.create(irasas);
+                        }
+                        close();
+                    }
                 }
             }
             else{
@@ -119,6 +125,7 @@ public class TransactionController {
     @FXML
     void editTransaction(Irasas transaction){
         create = false;
+        periodComboBox.setDisable(true);
 
         selected = transaction;
         //System.out.println(selected.getPavadinimas());

@@ -84,15 +84,15 @@ public class Controller implements Initializable {
             FXMLLoader loader = new FXMLLoader(getClass().getResource("edit.fxml"));
             Parent root = loader.load();
 
+            TransactionController controller = loader.getController();
+            controller.editTransaction(selected);
+
             Stage newStage = new Stage();
             newStage.setTitle(text);
             newStage.setScene(new Scene(root));
+            newStage.setOnHidden(event -> perkrauti());
 
             newStage.show();
-
-            TransactionController controller = loader.getController();
-            System.out.println(controller);
-            controller.editTransaction(selected);
         }
     }
     @FXML
